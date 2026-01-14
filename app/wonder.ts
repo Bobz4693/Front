@@ -1,9 +1,9 @@
-import img1 from "./photos/img1.png";
-import img2 from "./photos/img2.png";
-import img3 from "./photos/img3.png";
-import img4 from "./photos/img4.png";
-import img5 from "./photos/img5.png";
-import img6 from "./photos/img6.png";
+import img1 from "./photos/image1.png";
+import img2 from "./photos/image2.png";
+import img3 from "./photos/image3.png";
+import img4 from "./photos/image4.png";
+import img5 from "./photos/image5.png";
+import img6 from "./photos/image6.png";
 import type { StaticImageData } from "next/image";
 
 export type WonderImage = {
